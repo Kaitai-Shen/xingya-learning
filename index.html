@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <title>星芽学伴 · 和好奇心一起长大</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="星芽学伴，回到首页"><span class="brand-icon">✳</span><span>星芽学伴<small>和好奇心一起长大</small></span></a>
+      <div class="nav-label">我的学习空间</div>
+      <button class="nav-item active" id="homeBtn"><span>⌂</span> 学习首页 <b>›</b></button>
+      <div class="nav-label subject-label">选择一门学科</div>
+      <div class="subject-nav" id="subjectNav"></div>
+      <div class="sidebar-note"><span>✦</span><div><strong>每天进步一点点</strong><p>遇到不会的题目，<br>我们一起慢慢想。</p></div></div>
+      <div class="side-bottom">为好奇的小脑袋而设计 ♡</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="crumb">学习空间 <span>/</span> <strong id="crumb">学习首页</strong></div><div class="top-right"><span class="demo-pill"><i></i> 界面演示版</span><div class="avatar">芽</div></div></header>
+      <div class="content" id="content">
+        <section id="homeView">
+          <div class="welcome"><div><div class="eyebrow"><span>✦</span> 你好呀，小小探索家</div><h1>今天，想探索什么呢<span>？</span></h1><p>不着急，选一门喜欢的学科，<br>我们一起把不会的地方弄明白。</p><a class="start-link" href="#subjects">开始今天的学习 <span>↗</span></a></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="star star-one">✦</div><div class="star star-two">✳</div><div class="planet">✿</div><div class="book"><span>✦</span><div>好奇<br>是成长的<br>第一步</div></div><div class="pencil">✎</div></div></div>
+          <div class="section-heading" id="subjects"><div><div class="section-kicker">PICK A SUBJECT</div><h2>选一门学科，出发吧 <span>✳</span></h2><p>有什么问题都可以问，我们一起寻找答案。</p></div><span class="grade">✦ 四年级学习空间</span></div>
+          <div class="cards" id="cards"></div>
+          <div class="tip"><div class="tip-icon">✳</div><div><strong>不知道怎么开始？</strong><p>点开一门学科，试试里面的问题，或者直接说出你的困惑。</p></div><span>慢慢来，没关系 ↗</span></div>
+        </section>
+        <section id="chatView" hidden>
+          <button class="back" id="backBtn">← 返回学习首页</button>
+          <div class="chat-heading"><div><div class="section-kicker">LET'S LEARN TOGETHER</div><h1 id="chatTitle"></h1><p id="chatSubtitle"></p></div><div id="chatBadge" class="chat-badge"></div></div>
+          <div class="demo-notice"><span>✦</span><div><strong>现在是界面演示</strong><br>学伴还没有接入 AI，下面的回复只是示例，不能用来判断答案对错。</div></div>
+          <div class="chat-panel"><div class="chat-panel-head"><div><span class="online-dot"></span> 星芽学伴 <small>陪你一起想</small></div><button id="resetBtn">重新开始 ↻</button></div><div class="messages" id="messages" aria-live="polite"></div><div class="suggestions" id="suggestions"></div><form id="chatForm"><label for="messageInput">你的问题</label><div class="input-row"><textarea id="messageInput" rows="1" maxlength="1000" placeholder="把你的问题写在这里……"></textarea><button class="send" type="submit">发送 <span>↗</span></button></div><div class="input-footer"><span>可以问问题，也可以说说你卡在哪里</span><div><button type="button" class="future" data-feature="语音">♩ 语音 <em>即将开放</em></button><button type="button" class="future" data-feature="图片">▧ 图片 <em>即将开放</em></button></div></div></form><div id="notice" class="inline-notice" role="status" hidden></div></div>
+          <p class="chat-foot">✧ 不会也没关系，每一次提问都是进步。</p>
+        </section>
+      </div>
+      <footer><span>星芽学伴 · 让学习多一点好奇</span><span>MADE FOR CURIOUS MINDS ✳</span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
