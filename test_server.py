@@ -150,7 +150,10 @@ class BridgeProtocolTests(unittest.TestCase):
             with urllib.request.urlopen(request, timeout=4) as response:
                 return response.status, response.read()
         except urllib.error.HTTPError as exc:
-            return exc.code, exc.read()
+            try:
+                return exc.code, exc.read()
+            finally:
+                exc.close()
 
     def chat(self, payload=None, **header_overrides):
         if payload is None:

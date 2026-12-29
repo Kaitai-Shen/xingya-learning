@@ -340,7 +340,7 @@ async function send(question, retry = false) {
     request.bubble.classList.remove('thinking');
     const code = error?.code;
     const messages = {
-      quota: '免费模型的使用额度暂时用完了。你的问题还在，可以稍后再试，或换一个可用模型。',
+      quota: '免费模型的使用额度暂时用完了。你的问题还在，可以稍后再试。',
       upstream: '学伴暂时没有拿到回答。你的问题还在，可以稍后再试一次；如果还不行，请重新连接。',
       stopped: '回答先停在这里啦。你的问题还在，可以点“再试一次”让学伴重新回答。',
       invalid: '当前选择的模型暂时不能使用。请换一个可用模型后再试，你的问题还在。'
